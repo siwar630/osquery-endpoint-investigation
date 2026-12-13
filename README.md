@@ -7,7 +7,7 @@ This project explores **osquery**, an open-source endpoint visibility and data c
 The lab focuses on collecting system observables, investigating process and network activity, correlating information across multiple tables, and understanding the limitations of snapshot-based monitoring.
 
 It also demonstrates how event-based telemetry through `osqueryd` can help identify short-lived process executions that may not be visible through traditional snapshot queries.
-<img width="833" height="187" alt="osquery" src="https://github.com/user-attachments/assets/daecbff1-be8a-4f4e-a164-5d77598297e0" />
+<img width="542" height="503" alt="osquery" src="https://github.com/user-attachments/assets/8ee2cb40-9b37-41b3-aece-a35a2ad8fb54" />
 
 
 ## Environment & Tools
@@ -78,6 +78,8 @@ The event logs preserved execution details, including:
 - Execution timestamp
 
 This demonstrated how event-based telemetry can provide visibility into short-lived process executions that may be missed by periodic snapshots.
+<img width="833" height="187" alt="osquery" src="https://github.com/user-attachments/assets/daecbff1-be8a-4f4e-a164-5d77598297e0" />
+
 
 ## Key Takeaways
 
